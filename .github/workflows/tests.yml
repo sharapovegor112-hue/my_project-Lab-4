@@ -10,4 +10,5 @@ jobs:
           python-version: '3.11'
       - run: pip install poetry
       - run: poetry install
+      - run: poetry add pytest-cov
       - run: poetry run pytest --cov=src
